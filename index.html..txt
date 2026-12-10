@@ -1,0 +1,180 @@
+<div class="site-shell">
+  <section id="cover" class="screen cover active">
+    <div class="cover-stars">✦　✧　✦　✧　✦</div>
+    <p class="eyebrow">UM PEQUENO UNIVERSO CHAMADO</p>
+    <h1>RED <span>VELVET</span></h1>
+    <p class="cover-subtitle">feito de lembranças, arte e intensidade.</p>
+
+    <div class="cover-collage">
+      <img src="https://drive.google.com/thumbnail?id=1mJGRSyOdQUPZ_4jYH3ChMRB8bs0qVy2i&sz=w1200" alt="Foto 1">
+      <img src="https://drive.google.com/thumbnail?id=1mS_OTVwSU8cbv_-5YYKj9j1DfOJVfkHp&sz=w1200" alt="Foto 2">
+      <img src="https://drive.google.com/thumbnail?id=1rfVTYhaa6PidAIyKRoBxPCLBDsRX3WDO&sz=w1200" alt="Foto 3">
+      <img src="https://drive.google.com/thumbnail?id=126_cLXXSJQhaU34mqd3a_j4OtVxPcY79&sz=w1200" alt="Foto 4">
+    </div>
+
+    <p class="cover-quote">“Há pessoas que parecem carregar um universo inteiro dentro de si.”</p>
+    <button class="gold-button" onclick="enterSite()">ENTRAR NO UNIVERSO ✦</button>
+    <div class="cover-footer">01 · RED VELVET · 01</div>
+  </section>
+
+  <section id="home" class="screen">
+    <header class="topbar">
+      <span class="brand">RED VELVET <small>um universo particular</small></span>
+      <button class="menu-button" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <nav id="menu" class="menu">
+      <a href="#tarot" onclick="closeMenu()">Tarô</a>
+      <a href="#gallery" onclick="closeMenu()">Galeria</a>
+      <a href="#art" onclick="closeMenu()">Entre tintas e mundos</a>
+      <a href="#game" onclick="closeMenu()">Joguinho</a>
+      <a href="#music" onclick="closeMenu()">Playlist</a>
+      <a href="#declaration" onclick="closeMenu()">Uma declaração</a>
+    </nav>
+
+    <main>
+      <section class="secret-area">
+        <span class="tiny-star">✦</span>
+        <p class="eyebrow">UM PEQUENO AVISO</p>
+        <button id="secretTrigger" class="secret-trigger">
+          pisca duas vezes se você precisar de ajuda.
+        </button>
+        <p class="microcopy">às vezes, os detalhes escondem alguma coisa.</p>
+      </section>
+
+      <section class="intro-section">
+        <p class="eyebrow">BEM-VINDA AO SEU UNIVERSO</p>
+        <h2>Algumas coisas merecem<br><em>ser guardadas.</em></h2>
+        <p>Um lugar feito de pequenos detalhes, lembranças, símbolos e tudo aquilo que torna alguém impossível de reproduzir.</p>
+        <div class="ornament">✦ ─────── ☾ ─────── ✦</div>
+      </section>
+
+      <section id="tarot" class="content-section">
+        <p class="eyebrow">ARCANOS MAIORES</p>
+        <h2>Um pouco de <em>destino.</em></h2>
+        <p class="section-intro">Cinco cartas. Cinco símbolos. Cinco maneiras de enxergar um universo.</p>
+        <div id="tarotGrid" class="tarot-grid"></div>
+        <div id="tarotReading" class="tarot-reading hidden">
+          <button class="close-reading" onclick="closeTarot()">×</button>
+          <div id="tarotReadingContent"></div>
+        </div>
+      </section>
+
+      <section id="gallery" class="content-section">
+        <p class="eyebrow">FRAGMENTOS DE UM UNIVERSO</p>
+        <h2>Pequena <em>galeria.</em></h2>
+        <p class="section-intro">Algumas imagens guardam mais do que aquilo que mostram.</p>
+        <div class="photo-gallery">
+          <img src="https://drive.google.com/thumbnail?id=1LNwF99iHF7dpkBwQlPtmOj5I4rliJoul&sz=w1200" alt="Memória 1">
+          <img src="https://drive.google.com/thumbnail?id=1VjfGZoOraoD1zF94C6QNwGTI2wS8w4DT&sz=w1200" alt="Memória 2">
+          <img src="https://drive.google.com/thumbnail?id=1d7YIEUv20ABUQSPhydcE83fig8pF3gPu&sz=w1200" alt="Memória 3">
+          <img src="https://drive.google.com/thumbnail?id=1GE6tfhOUcxADs4d_hoedzz9NjdstQusd&sz=w1200" alt="Memória 4">
+          <img src="https://drive.google.com/thumbnail?id=1dhQ82hDGJ5K5kkauKZ32IgXlcEovOtZh&sz=w1200" alt="Memória 5">
+          <img src="https://drive.google.com/thumbnail?id=1PY8Uuw55kn3grJ4zYp0zgezVdnfzuSa_&sz=w1200" alt="Memória 6">
+          <img src="https://drive.google.com/thumbnail?id=1CQLIHe3DHGUY9rCfrLtfuWZ3MJ5BQcBS&sz=w1200" alt="Memória 7">
+          <img src="https://drive.google.com/thumbnail?id=172deIVSWy_9WZA4kQaaPvMaGIoLprrcH&sz=w1200" alt="Memória 8">
+        </div>
+      </section>
+
+      <section id="art" class="content-section art-section">
+        <p class="eyebrow">UM LUGAR PARA A CRIATIVIDADE</p>
+        <h2>Entre tintas <em>e mundos.</em></h2>
+        <div class="paint-frame">
+          <div class="paint-canvas">
+            <span>✦</span><span>☾</span><span>✧</span>
+            <p>ART IS<br>ANOTHER<br>UNIVERSE</p>
+          </div>
+        </div>
+        <p class="art-text">
+          Existe algo bonito em quem consegue transformar uma tela em um mundo.
+          Em quem encontra cores onde outras pessoas enxergam apenas espaços vazios.
+          Talvez a arte seja isso: uma maneira de mostrar aquilo que nem sempre cabe
+          nas palavras. E eu gosto de imaginar quantos universos existem por trás
+          de cada coisa que você cria.
+        </p>
+      </section>
+
+      <section id="game" class="content-section">
+        <p class="eyebrow">UM INTERVALO NO UNIVERSO</p>
+        <h2>Caça às <em>estrelas.</em></h2>
+        <p class="section-intro">Toque nas estrelas e tente juntar o máximo que conseguir em 20 segundos!</p>
+        <div class="game-panel">
+          <div class="game-status">
+            <span>ESTRELAS: <b id="score">0</b></span>
+            <span>TEMPO: <b id="timer">20</b>s</span>
+          </div>
+          <div id="gameBoard" class="game-board">
+            <p id="gameMessage">Pronta para jogar?</p>
+          </div>
+          <button id="gameStart" class="gold-button" onclick="startGame()">COMEÇAR</button>
+        </div>
+      </section>
+
+      <section id="music" class="content-section music-section">
+        <p class="eyebrow">UMA TRILHA SONORA PARTICULAR</p>
+        <h2>RED VELVET <em>on repeat.</em></h2>
+      <p class="section-intro">P.S.: Se a música não tocar por aqui, é só clicar em "Assistir pelo YouTube", logo abaixo. ✦</p>
+
+        <div class="record-player">
+          <div class="vinyl" id="vinyl">
+            <div class="vinyl-label">RED<br>VELVET</div>
+          </div>
+          <div class="tonearm"></div>
+        </div>
+
+        <div id="musicList" class="music-list"></div>
+        <div id="musicPlayer" class="music-player">
+          <p>Escolha uma faixa para começar.</p>
+        </div>
+        <p class="microcopy">A reprodução começa quando você escolhe uma música.</p>
+      </section>
+
+      <section id="declaration" class="content-section declaration-section">
+        <p class="eyebrow">ANTES DE IR</p>
+        <h2>Uma última <em>coisa.</em></h2>
+        <div class="letter-card">
+          <p>
+            Existem pessoas que passam pela nossa vida e existem aquelas que,
+            de alguma forma, acabam se tornando parte da maneira como enxergamos
+            o mundo. Você tem seus próprios detalhes, suas cores, suas ideias,
+            suas contradições e essa maneira tão particular de existir.
+          </p>
+          <p>
+            Este pequeno espaço é uma tentativa de reunir um pouco daquilo que
+            me faz admirar você. Não para definir quem você é, porque ninguém
+            caberia em uma página, mas para lembrar que existe beleza em cada
+            uma das suas versões.
+          </p>
+          <p class="signature">Com carinho, acúmulo de átomos do barro branco. ✦</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>RED VELVET</span>
+      <p>feito de detalhes que não cabem em qualquer lugar.</p>
+      <span>✦ ☾ ✦</span>
+    </footer>
+  </section>
+</div>
+
+<div id="noteOverlay" class="note-overlay">
+  <div class="fire fire-one"></div>
+  <div class="fire fire-two"></div>
+  <div class="flame flame-one"></div>
+  <div class="flame flame-two"></div>
+  <div class="flame flame-three"></div>
+  <article class="secret-note">
+    <button class="note-close" onclick="closeNote()">×</button>
+    <span class="note-stamp">UM RECADO PARTICULAR</span>
+    <p>Finalmente aprendi a fazer um site com recadinho.<br>
+    Eu amo, eu amo queimar por você.<br>
+    Talvez eu nunca tenha descoberto se era o vermelho dos seus cabelos ou tudo aquilo que você carregava que fazia parecer que havia fogo por perto.</p>
+    <span class="note-end">✦</span>
+  </article>
+</div>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <button>×</button>
+  <img id="lightboxImage" src="" alt="Foto ampliada">
+</div>
