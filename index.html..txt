@@ -1,3 +1,16 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#19090f">
+  <meta name="description" content="Um pequeno universo chamado RED VELVET, feito de lembranças, arte e intensidade.">
+  <title>RED VELVET</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
 <div class="site-shell">
   <section id="cover" class="screen cover active">
     <div class="cover-stars">✦　✧　✦　✧　✦</div>
@@ -113,7 +126,7 @@
       <section id="music" class="content-section music-section">
         <p class="eyebrow">UMA TRILHA SONORA PARTICULAR</p>
         <h2>RED VELVET <em>on repeat.</em></h2>
-      <p class="section-intro">P.S.: Se a música não tocar por aqui, é só clicar em "Assistir pelo YouTube", logo abaixo. ✦</p>
+        <p class="section-intro">P.S.: Se a música não tocar por aqui, é só clicar em "Assistir pelo YouTube", logo abaixo. ✦</p>
 
         <div class="record-player">
           <div class="vinyl" id="vinyl">
@@ -178,3 +191,9 @@
   <button>×</button>
   <img id="lightboxImage" src="" alt="Foto ampliada">
 </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
+
+              
